@@ -2,9 +2,12 @@
 
 import os
 from typing import Any
+from dotenv import load_dotenv
 import uvicorn
 from fastapi import FastAPI, HTTPException, status
 from fastapi.responses import JSONResponse
+
+load_dotenv()
 
 from esteira.modelos import (
     CriarPedidoRequisicao,
